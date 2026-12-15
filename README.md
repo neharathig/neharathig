@@ -1,44 +1,66 @@
-Hi, I am Neha! Great to see you here! 👋
-=====================
-* 🥋 I'm very Passionate For Programming and Problem-Solving enthusiasts. I'm always ready to learn new things with Effective ideas.
-* 👨‍💻 Love to learn new technologies and to explore new sets of areas.
-* 👯 I’m looking to collaborate on OpenSource Projects
-* 👀 I’m interested in engineering systems to build a better future
-* 🌍 based in India
-* ✉️  You can contact me on any social media platform. 
+# Hi, I'm Neha Rathi 👋
 
-### Skills
+**Specialist Programmer · Java · Spring Boot · Microservices · Backend Systems**
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a>
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
-</p>
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Senior%20SWE%20Roles-brightgreen?style=flat-square) ![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-blue?style=flat-square) ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=flat-square)
 
+---
 
-### Socials
+## About Me
 
-<p align="left"> <a href="https://www.github.com/neharathig" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/neharathig" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/neharathig" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
+Backend engineer with 5+ years at **Infosys STG**, shipping production-grade Java/Spring Boot microservices for Fortune 500 clients across **retail, airlines, telecom, and banking**. I specialize in legacy modernization, high-performance async systems, and scalable microservices architecture.
 
-### Badges
+Currently seeking **Senior Software Engineer** roles — open to on-site, hybrid, or remote.
 
-[![@neharathig's Holopin board](https://holopin.me/neharathig)](https://holopin.io/@neharathig)
+---
 
-<!--
-<b>My GitHub Stats</b> -->
-  <!---
-  <p align="left"> <img src="https://komarev.com/ghpvc/?username=neharathig&label=Profile%20views&color=0891b2&style=plastic" alt="neharathig" /> </p>
-  -->
+## Projects
 
-<!--
-  <a href="http://www.github.com/neharathig"><img src="https://github-readme-streak-stats.herokuapp.com/?user=neharathig&stroke=ffffff&background=1c1917&ring=FBB741&fire=eb7434&currStreakNum=ffffff&currStreakLabel=eb7434&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+**📡 Circles (Telecom) — SIM Port-In Platform**
+- Event-driven SIM number portability system built on multiple microservices with **RabbitMQ** for async handling
 
+**🛒 Total Imports Payment System — Walmart**
+- Modernized legacy .NET app to **Spring Boot** · async processing with **CompletableFuture** · 20% perf boost
 
-[![Neha's github activity graph](https://github-readme-activity-graph.cyclic.app/graph?username=neharathig&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph)](https://github.com/neharathig)
--->
+**✈️ TripNarrative Migration — United Airlines**
+- Tibco BW → Spring Boot migration · **WebFlux + Apache Camel** · deployed to AWS · 50% fewer post-deploy defects
+
+**🏦 Core Banking — API Backend**
+- Secure REST API controllers for a top American bank's core banking data layer
+
+**🤝 Infosys Talent Acquisition Platform**
+- Python batch job: PostgreSQL → Elasticsearch migration · 25% faster batch execution · Power BI analytics
+
+---
+
+## Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+
+**Backend & Frameworks**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Apache Camel](https://img.shields.io/badge/Apache%20Camel-ED1B24?style=flat-square) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Microservices](https://img.shields.io/badge/Microservices-0052CC?style=flat-square) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+
+**Databases**
+
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
+**Testing & Observability**
+
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78C257?style=flat-square) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+**AI Tools**
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white) ![Qodo](https://img.shields.io/badge/Qodo-6E44FF?style=flat-square)
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-neharathig-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neharathig/) [![GitHub](https://img.shields.io/badge/GitHub-neharathig-181717?style=flat-square&logo=github&logoColor=white)](https://www.github.com/neharathig) [![LeetCode](https://img.shields.io/badge/LeetCode-neharathig-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/neharathig)

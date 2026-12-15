@@ -2,7 +2,7 @@
 
 **Specialist Programmer · Java · Spring Boot · Microservices · Backend Systems**
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Senior%20SWE%20Roles-brightgreen?style=flat-square) ![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-blue?style=flat-square) ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=flat-square)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Senior%20SWE%20Roles-brightgreen?style=flat-square) ![Experience](https://img.shields.io/badge/Experience-5%2B%20Years-blue?style=flat-square) ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=flat-square) ![Profile Views](https://komarev.com/ghpvc/?username=neharathig&color=blueviolet&style=flat-square&label=Profile%20Views)
 
 ---
 
